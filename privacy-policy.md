@@ -127,7 +127,7 @@ Depending on where you live (for example under the GDPR, UK GDPR or US state
 laws such as the CCPA/CPRA), you may have the right to access, correct, delete
 or port your personal information, to object to or restrict certain uses, and
 to withdraw consent. To exercise these rights, use the in-app options above or
-email **[SUPPORT EMAIL]**. You may also complain to your local data protection
+email **chess.crush.puzzles@gmail.com**. You may also complain to your local data protection
 authority.
 
 ## 9. Security
